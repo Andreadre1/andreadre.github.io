@@ -217,8 +217,69 @@ footer:"© 2026 Andrea Dre. Tutti i diritti riservati."
 }
 };
 
+const editions = {
+  en: {
+    bridge: {
+      title: "On the Other Side of the Bridge",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/sZ83EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details?id=sZ83EgAAQBAJ",
+      audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM"
+    },
+    silence: {
+      title: "Thirty Days of Silence",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/Uxg9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details?id=Uxg9EgAAQBAJ",
+      audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_THIRTY_DAYS_OF_SILENCE?id=AQAAAECmZEUk8M"
+    }
+  },
+  ua: {
+    bridge: {
+      title: "По той бік мосту",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/7Z83EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details?id=7Z83EgAAQBAJ",
+      audio: ""
+    },
+    silence: {
+      title: "Тридцять днів тиші",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/Xhc9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details?id=Xhc9EgAAQBAJ",
+      audio: ""
+    }
+  },
+  it: {
+    bridge: {
+      title: "Dall'altra parte del ponte",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/-r46EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details/Andrea_Dre_DALL_ALTRA_PARTE_DEL_PONTE?id=-r46EgAAQBAJ",
+      audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_DALL_ALTRA_PARTE_DEL_PONTE?id=AQAAAEAmu137aM"
+    },
+    silence: {
+      title: "Trenta giorni di silenzio",
+      cover: "https://books.google.com/books/publisher/content/images/frontcover/9Rc9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
+      ebook: "https://play.google.com/store/books/details?id=9Rc9EgAAQBAJ",
+      audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_TRENTA_GIORNI_DI_SILENZIO?id=AQAAAECmpB7kqM"
+    }
+  }
+};
+
+function updateBookEditions(lang) {
+  ["bridge", "silence"].forEach(id => {
+    const book = editions[lang][id];
+
+    document.getElementById(id + "Title").textContent = book.title;
+    document.getElementById(id + "Cover").src = book.cover;
+    document.getElementById(id + "Cover").alt = book.title;
+    document.getElementById(id + "Ebook").href = book.ebook;
+
+    const audio = document.getElementById(id + "Audio");
+    audio.hidden = !book.audio;
+    if (book.audio) audio.href = book.audio;
+  });
+}
+
 function setLanguage(lang){
 const t=translations[lang];
+  updateBookEditions(lang);
 document.documentElement.lang=lang==="ua"?"uk":lang;
 document.querySelectorAll("[data-i]").forEach(el=>{
 const key=el.dataset.i;
