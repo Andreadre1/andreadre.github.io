@@ -29,24 +29,21 @@ section{padding:90px 8%;scroll-margin-top:20px}
 h2{font-size:42px;font-weight:normal;margin:12px 0 30px}
 .intro{max-width:760px;color:#bdc7cf;font-size:18px}
 .book{display:grid;grid-template-columns:220px 1fr;gap:35px;align-items:center;margin-top:45px;padding:30px;background:#17232f;border:1px solid #293746}
-.cover{aspect-ratio:2/3;background:linear-gradient(145deg,#293d50,#101923);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#d5b477;border:1px solid #56616a;font-size:23px;letter-spacing:2px}
-.book h3{font-size:29px;font-weight:normal;margin-bottom:10px}
-.book p{color:#bdc7cf}
-.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}
-.links a{color:#d5b477;text-decoration:none;border-bottom:1px solid #78694f;font:12px Arial,sans-serif;letter-spacing:1px}
-.dark{background:#0c141d}
-.contact{background:#17232f}
-footer{padding:30px 8%;color:#87939e;font:12px Arial,sans-serif;border-top:1px solid #293746}
-@media(max-width:650px){
-nav{padding:20px 6%}
-.nav-right{gap:14px}
-nav .nav-links{display:flex;gap:12px;flex-wrap:wrap}
-.hero{margin:auto 6%}
-.book{grid-template-columns:1fr}
-.cover{max-width:210px}
-section{padding:65px 6%}
-h2{font-size:34px}
+
+.cover{
+  aspect-ratio:2/3;
+  max-width:220px;
+  overflow:hidden;
+  background:#17232f;
+  border:1px solid #56616a;
 }
+.cover img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
 </style>
 </head>
 <body>
@@ -82,7 +79,39 @@ h2{font-size:34px}
 </section>
 
 <section id="books" class="dark">
-<div class="section-label" data-i="booksLabel">02 / THE BOOKS</div>
+
+<div class="book">
+  <div class="cover">
+    <img id="bridgeCover"
+      src="https://books.google.com/books/publisher/content/images/frontcover/sZ83EgAAQBAJ?fife=w800-h1200&source=gbs_api"
+      alt="On the Other Side of the Bridge">
+  </div>
+  <div>
+    <h3 id="bridgeTitle">On the Other Side of the Bridge</h3>
+    <p data-i="bridgeText">A crime thriller set in Milan. A story of revenge, loss, corruption and the choices that can change two lives forever.</p>
+    <div class="links">
+      <a id="bridgeEbook" href="https://play.google.com/store/books/details?id=sZ83EgAAQBAJ" target="_blank" rel="noopener" data-i="readBook">READ THE E-BOOK</a>
+      <a id="bridgeAudio" href="https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM" target="_blank" rel="noopener" data-i="listenBook">LISTEN TO THE AUDIOBOOK</a>
+    </div>
+  </div>
+</div>
+
+<div class="book">
+  <div class="cover">
+    <img id="silenceCover"
+      src="https://books.google.com/books/publisher/content/images/frontcover/Uxg9EgAAQBAJ?fife=w800-h1200&source=gbs_api"
+      alt="Thirty Days of Silence">
+  </div>
+  <div>
+    <h3 id="silenceTitle">Thirty Days of Silence</h3>
+    <p data-i="silenceText">Available in e-book and audiobook editions.</p>
+    <div class="links">
+      <a id="silenceEbook" href="https://play.google.com/store/books/details?id=Uxg9EgAAQBAJ" target="_blank" rel="noopener" data-i="readBook">READ THE E-BOOK</a>
+      <a id="silenceAudio" href="https://play.google.com/store/audiobooks/details/Andrea_Dre_THIRTY_DAYS_OF_SILENCE?id=AQAAAECmZEUk8M" target="_blank" rel="noopener" data-i="listenBook">LISTEN TO THE AUDIOBOOK</a>
+    </div>
+  </div>
+</div>
+
 <h2 data-i="booksTitle">Selected Works</h2>
 <p class="intro" data-i="booksIntro">Discover the stories, available editions and audio experiences.</p>
 
