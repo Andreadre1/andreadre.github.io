@@ -6,232 +6,448 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Official website of Andrea Dre — author of crime thrillers and psychological fiction.">
 <title>Andrea Dre | Official Author Website</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#101923;color:#e9edf0;font-family:Georgia,serif;line-height:1.7}
-header{min-height:85vh;background:linear-gradient(90deg,rgba(8,16,25,.96),rgba(8,16,25,.55)),linear-gradient(0deg,#101923,transparent 60%),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;flex-direction:column}
-nav{display:flex;justify-content:space-between;align-items:center;padding:28px 8%;gap:20px;flex-wrap:wrap}
-.logo{font-size:25px;letter-spacing:4px;color:#d5b477}
-.nav-right{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-nav a{color:#e9edf0;text-decoration:none;font:13px Arial,sans-serif;letter-spacing:1px}
-nav a:hover{color:#d5b477}
-.languages{display:flex;gap:7px}
-.languages button{background:transparent;border:1px solid #65717d;color:#e9edf0;padding:7px 10px;cursor:pointer;font:12px Arial,sans-serif}
-.languages button.active,.languages button:hover{border-color:#d5b477;color:#d5b477}
-.hero{margin:auto 8%;padding:80px 0;max-width:750px}
-.eyebrow,.section-label{color:#d5b477;letter-spacing:4px;font:11px Arial,sans-serif}
-h1{font-size:clamp(48px,8vw,88px);font-weight:normal;line-height:1.08;margin:22px 0}
-.hero p{font-size:21px;color:#c3cbd2;max-width:590px}
-.button{display:inline-block;margin-top:30px;padding:13px 27px;border:1px solid #d5b477;color:#d5b477;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:2px}
-.button:hover{background:#d5b477;color:#101923}
-section{padding:90px 8%;scroll-margin-top:20px}
-h2{font-size:42px;font-weight:normal;margin:12px 0 30px}
-.intro{max-width:760px;color:#bdc7cf;font-size:18px}
-.book{display:grid;grid-template-columns:220px 1fr;gap:35px;align-items:center;margin-top:45px;padding:30px;background:#17232f;border:1px solid #293746}
-.cover{aspect-ratio:2/3;background:linear-gradient(145deg,#293d50,#101923);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#d5b477;border:1px solid #56616a;font-size:23px;letter-spacing:2px}
-.book h3{font-size:29px;font-weight:normal;margin-bottom:10px}
-.book p{color:#bdc7cf}
-.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}
-.links a{color:#d5b477;text-decoration:none;border-bottom:1px solid #78694f;font:12px Arial,sans-serif;letter-spacing:1px}
-.dark{background:#0c141d}
-.contact{background:#17232f}
-footer{padding:30px 8%;color:#87939e;font:12px Arial,sans-serif;border-top:1px solid #293746}
-@media(max-width:650px){
-nav{padding:20px 6%}
-.nav-right{gap:14px}
-nav .nav-links{display:flex;gap:12px;flex-wrap:wrap}
-.hero{margin:auto 6%}
-.book{grid-template-columns:1fr}
-.cover{
-  aspect-ratio:2/3;
-  max-width:220px;
-  overflow:hidden;
-  background:#17232f;
-  border:1px solid #56616a;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-.cover img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
+
+html {
+  scroll-behavior: smooth;
 }
-section{padding:65px 6%}
-h2{font-size:34px}
+
+body {
+  background: #101923;
+  color: #e9edf0;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+
+header {
+  min-height: 85vh;
+  background:
+    linear-gradient(90deg, rgba(8,16,25,.96), rgba(8,16,25,.55)),
+    linear-gradient(0deg, #101923, transparent 60%),
+    url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 8%;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 25px;
+  letter-spacing: 4px;
+  color: #d5b477;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #e9edf0;
+  text-decoration: none;
+  font: 13px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: #d5b477;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.languages {
+  display: flex;
+  gap: 7px;
+}
+
+.languages button {
+  background: transparent;
+  border: 1px solid #65717d;
+  color: #e9edf0;
+  padding: 7px 10px;
+  cursor: pointer;
+  font: 12px Arial, sans-serif;
+}
+
+.languages button.active,
+.languages button:hover {
+  border-color: #d5b477;
+  color: #d5b477;
+}
+
+.hero {
+  margin: auto 8%;
+  padding: 80px 0;
+  max-width: 750px;
+}
+
+.eyebrow,
+.section-label {
+  color: #d5b477;
+  letter-spacing: 4px;
+  font: 11px Arial, sans-serif;
+}
+
+h1 {
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: normal;
+  line-height: 1.08;
+  margin: 22px 0;
+}
+
+.hero p {
+  font-size: 21px;
+  color: #c3cbd2;
+  max-width: 590px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 13px 27px;
+  border: 1px solid #d5b477;
+  color: #d5b477;
+  text-decoration: none;
+  font: 12px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+.button:hover {
+  background: #d5b477;
+  color: #101923;
+}
+
+section {
+  padding: 90px 8%;
+  scroll-margin-top: 20px;
+}
+
+h2 {
+  font-size: 42px;
+  font-weight: normal;
+  margin: 12px 0 30px;
+}
+
+.intro {
+  max-width: 760px;
+  color: #bdc7cf;
+  font-size: 18px;
+}
+
+.dark {
+  background: #0c141d;
+}
+
+.book {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 35px;
+  align-items: center;
+  margin-top: 45px;
+  padding: 30px;
+  background: #17232f;
+  border: 1px solid #293746;
+}
+
+.cover {
+  aspect-ratio: 2 / 3;
+  max-width: 220px;
+  overflow: hidden;
+  background: #17232f;
+  border: 1px solid #56616a;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book h3 {
+  font-size: 29px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.book p {
+  color: #bdc7cf;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.links a {
+  color: #d5b477;
+  text-decoration: none;
+  border-bottom: 1px solid #78694f;
+  font: 12px Arial, sans-serif;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+}
+
+.links a:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.links a[hidden] {
+  display: none;
+}
+
+.contact {
+  background: #17232f;
+}
+
+footer {
+  padding: 30px 8%;
+  color: #87939e;
+  font: 12px Arial, sans-serif;
+  border-top: 1px solid #293746;
+}
+
+@media(max-width: 650px) {
+  nav {
+    padding: 20px 6%;
+  }
+
+  .nav-right {
+    gap: 14px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .hero {
+    margin: auto 6%;
+  }
+
+  .book {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .cover {
+    max-width: 210px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<nav>
-<div class="logo">ANDREA DRE</div>
-<div class="nav-right">
-<div class="nav-links">
-<a href="#about" data-i="navAuthor">AUTHOR</a>
-<a href="#books" data-i="navBooks">BOOKS</a>
-<a href="#screen" data-i="navScreen">SCREEN</a>
-<a href="#contact" data-i="navContact">CONTACT</a>
-</div>
-<div class="languages">
-<button class="active" data-lang="en">EN</button>
-<button data-lang="ua">UA</button>
-<button data-lang="it">IT</button>
-</div>
-</div>
-</nav>
-<div class="hero">
-<div class="eyebrow" data-i="eyebrow">OFFICIAL AUTHOR WEBSITE</div>
-<h1 data-i="headline">Stories that<br>stay with you.</h1>
-<p data-i="heroText">Crime. Secrets. Human nature. Stories where every choice has a consequence.</p>
-<a class="button" href="#books" data-i="heroButton">EXPLORE THE BOOKS</a>
-</div>
+  <nav>
+    <div class="logo">ANDREA DRE</div>
+
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#about" data-i="navAuthor">AUTHOR</a>
+        <a href="#books" data-i="navBooks">BOOKS</a>
+        <a href="#screen" data-i="navScreen">SCREEN</a>
+        <a href="#contact" data-i="navContact">CONTACT</a>
+      </div>
+
+      <div class="languages">
+        <button class="active" data-lang="en">EN</button>
+        <button data-lang="ua">UA</button>
+        <button data-lang="it">IT</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="eyebrow" data-i="eyebrow">OFFICIAL AUTHOR WEBSITE</div>
+
+    <h1 data-i="headline">Stories that<br>stay with you.</h1>
+
+    <p data-i="heroText">
+      Crime. Secrets. Human nature. Stories where every choice has a consequence.
+    </p>
+
+    <a class="button" href="#books" data-i="heroButton">
+      EXPLORE THE BOOKS
+    </a>
+  </div>
 </header>
 
 <section id="about">
-<div class="section-label" data-i="aboutLabel">01 / THE AUTHOR</div>
-<h2 data-i="aboutTitle">Andrea Dre</h2>
-<p class="intro" data-i="aboutText">Andrea Dre is a fiction author whose stories explore human nature, difficult choices, revenge and the consequences of the past. His work brings together suspense, psychological depth and cinematic storytelling.</p>
+  <div class="section-label" data-i="aboutLabel">01 / THE AUTHOR</div>
+  <h2 data-i="aboutTitle">Andrea Dre</h2>
+
+  <p class="intro" data-i="aboutText">
+    Andrea Dre is a fiction author whose stories explore human nature,
+    difficult choices, revenge and the consequences of the past.
+    His work brings together suspense, psychological depth and cinematic storytelling.
+  </p>
 </section>
 
 <section id="books" class="dark">
-<div class="book">
-  <div class="cover">
-    <img id="bridgeCover"
-      src="https://books.google.com/books/publisher/content/images/frontcover/sZ83EgAAQBAJ?fife=w800-h1200&source=gbs_api"
-      alt="On the Other Side of the Bridge">
-  </div>
-  <div>
-    <h3 id="bridgeTitle">On the Other Side of the Bridge</h3>
-    <p data-i="bridgeText">A crime thriller set in Milan. A story of revenge, loss, corruption and the choices that can change two lives forever.</p>
-    <div class="links">
-      <a id="bridgeEbook" href="https://play.google.com/store/books/details?id=sZ83EgAAQBAJ" target="_blank" rel="noopener" data-i="readBook">READ THE E-BOOK</a>
-      <a id="bridgeAudio" href="https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM" target="_blank" rel="noopener" data-i="listenBook">LISTEN TO THE AUDIOBOOK</a>
+  <div class="section-label" data-i="booksLabel">02 / THE BOOKS</div>
+  <h2 data-i="booksTitle">Selected Works</h2>
+
+  <p class="intro" data-i="booksIntro">
+    Discover the stories, available editions and audio experiences.
+  </p>
+
+  <!-- BOOK 1: ON THE OTHER SIDE OF THE BRIDGE -->
+
+  <div class="book">
+    <div class="cover">
+      <img
+        id="bridgeCover"
+        src="https://books.google.com/books/publisher/content/images/frontcover/sZ83EgAAQBAJ?fife=w800-h1200&source=gbs_api"
+        alt="On the Other Side of the Bridge">
+    </div>
+
+    <div>
+      <h3 id="bridgeTitle">On the Other Side of the Bridge</h3>
+
+      <p data-i="bridgeText">
+        A crime thriller set in Milan. A story of revenge, loss,
+        corruption and the choices that can change two lives forever.
+      </p>
+
+      <div class="links">
+        <a
+          id="bridgeEbook"
+          href="https://play.google.com/store/books/details?id=sZ83EgAAQBAJ"
+          target="_blank"
+          rel="noopener"
+          data-i="readBook">
+          READ THE E-BOOK
+        </a>
+
+        <a
+          id="bridgeAudio"
+          href="https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM"
+          target="_blank"
+          rel="noopener"
+          data-i="listenBook">
+          LISTEN TO THE AUDIOBOOK
+        </a>
+      </div>
     </div>
   </div>
-</div>
 
-<div class="book">
-  <div class="cover">
-    <img id="silenceCover"
-      src="https://books.google.com/books/publisher/content/images/frontcover/Uxg9EgAAQBAJ?fife=w800-h1200&source=gbs_api"
-      alt="Thirty Days of Silence">
-  </div>
-  <div>
-    <h3 id="silenceTitle">Thirty Days of Silence</h3>
-    <p data-i="silenceText">Available in e-book and audiobook editions.</p>
-    <div class="links">
-      <a id="silenceEbook" href="https://play.google.com/store/books/details?id=Uxg9EgAAQBAJ" target="_blank" rel="noopener" data-i="readBook">READ THE E-BOOK</a>
-      <a id="silenceAudio" href="https://play.google.com/store/audiobooks/details/Andrea_Dre_THIRTY_DAYS_OF_SILENCE?id=AQAAAECmZEUk8M" target="_blank" rel="noopener" data-i="listenBook">LISTEN TO THE AUDIOBOOK</a>
+  <!-- BOOK 2: THIRTY DAYS OF SILENCE -->
+
+  <div class="book">
+    <div class="cover">
+      <img
+        id="silenceCover"
+        src="https://books.google.com/books/publisher/content/images/frontcover/Uxg9EgAAQBAJ?fife=w800-h1200&source=gbs_api"
+        alt="Thirty Days of Silence">
+    </div>
+
+    <div>
+      <h3 id="silenceTitle">Thirty Days of Silence</h3>
+
+      <p data-i="silenceText">
+        A story that explores silence, human nature and the events
+        that can change everything.
+      </p>
+
+      <div class="links">
+        <a
+          id="silenceEbook"
+          href="https://play.google.com/store/books/details?id=Uxg9EgAAQBAJ"
+          target="_blank"
+          rel="noopener"
+          data-i="readBook">
+          READ THE E-BOOK
+        </a>
+
+        <a
+          id="silenceAudio"
+          href="https://play.google.com/store/audiobooks/details/Andrea_Dre_THIRTY_DAYS_OF_SILENCE?id=AQAAAECmZEUk8M"
+          target="_blank"
+          rel="noopener"
+          data-i="listenBook">
+          LISTEN TO THE AUDIOBOOK
+        </a>
+      </div>
     </div>
   </div>
-</div>
-
-<h2 data-i="booksTitle">Selected Works</h2>
-<p class="intro" data-i="booksIntro">Discover the stories, available editions and audio experiences.</p>
-
-<div class="book">
-<div class="cover">ON THE<br>OTHER SIDE<br>OF THE BRIDGE</div>
-<div>
-<h3>On the Other Side of the Bridge</h3>
-<p data-i="bridgeText">A crime thriller set in Milan. A story of revenge, loss, corruption and the choices that can change two lives forever.</p>
-<div class="links">
-<a href="https://play.google.com/store/books/details?id=sZ83EgAAQBAJ" target="_blank" rel="noopener" data-i="readBook">READ THE E-BOOK</a>
-<a href="https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM" target="_blank" rel="noopener" data-i="listenBook">LISTEN TO THE AUDIOBOOK</a>
-</div>
-</div>
-</div>
-
-<div class="book">
-<div class="cover">THIRTY<br>DAYS OF<br>SILENCE</div>
-<div>
-<h3>Thirty Days of Silence</h3>
-<p data-i="silenceText">More information and editions will be added soon.</p>
-</div>
-</div>
 </section>
 
 <section id="screen">
-<div class="section-label" data-i="screenLabel">03 / FILM & TELEVISION</div>
-<h2 data-i="screenTitle">Stories for the Screen</h2>
-<p class="intro" data-i="screenText">Film adaptation rights for On the Other Side of the Bridge are available for discussion. The project is envisioned as a feature-length crime thriller with psychological drama and a morally complex story.</p>
-<a class="button" href="#contact" data-i="screenButton">ENQUIRIES ABOUT ADAPTATION RIGHTS</a>
+  <div class="section-label" data-i="screenLabel">
+    03 / FILM & TELEVISION
+  </div>
+
+  <h2 data-i="screenTitle">Stories for the Screen</h2>
+
+  <p class="intro" data-i="screenText">
+    Film adaptation rights for On the Other Side of the Bridge are
+    available for discussion. The project is envisioned as a feature-length
+    crime thriller with psychological drama and a morally complex story.
+  </p>
+
+  <a class="button" href="#contact" data-i="screenButton">
+    ENQUIRIES ABOUT ADAPTATION RIGHTS
+  </a>
 </section>
 
 <section id="contact" class="contact">
-<div class="section-label" data-i="contactLabel">04 / GET IN TOUCH</div>
-<h2 data-i="contactTitle">Contact</h2>
-<p class="intro" data-i="contactText">For publishing, translation, film adaptation and professional enquiries:</p>
-<p style="margin-top:20px;color:#d5b477">Email: [YOUR PROFESSIONAL EMAIL]</p>
-<p style="margin-top:12px;color:#bdc7cf">Andrea Dre<br>Legal rights holder: Andrii Ihorovych Drala</p>
+  <div class="section-label" data-i="contactLabel">04 / GET IN TOUCH</div>
+
+  <h2 data-i="contactTitle">Contact</h2>
+
+  <p class="intro" data-i="contactText">
+    For publishing, translation, film adaptation and professional enquiries:
+  </p>
+
+  <p style="margin-top:20px;color:#d5b477">
+    Email: [YOUR PROFESSIONAL EMAIL]
+  </p>
+
+  <p style="margin-top:12px;color:#bdc7cf">
+    Andrea Dre<br>
+    Legal rights holder: Andrii Ihorovych Drala
+  </p>
 </section>
 
-<footer data-i="footer">© 2026 Andrea Dre. All rights reserved.</footer>
+<footer data-i="footer">
+  © 2026 Andrea Dre. All rights reserved.
+</footer>
 
 <script>
-const translations={
-en:{
-navAuthor:"AUTHOR",navBooks:"BOOKS",navScreen:"SCREEN",navContact:"CONTACT",
-eyebrow:"OFFICIAL AUTHOR WEBSITE",
-headline:"Stories that<br>stay with you.",
-heroText:"Crime. Secrets. Human nature. Stories where every choice has a consequence.",
-heroButton:"EXPLORE THE BOOKS",
-aboutLabel:"01 / THE AUTHOR",aboutTitle:"Andrea Dre",
-aboutText:"Andrea Dre is a fiction author whose stories explore human nature, difficult choices, revenge and the consequences of the past. His work brings together suspense, psychological depth and cinematic storytelling.",
-booksLabel:"02 / THE BOOKS",booksTitle:"Selected Works",
-booksIntro:"Discover the stories, available editions and audio experiences.",
-bridgeText:"A crime thriller set in Milan. A story of revenge, loss, corruption and the choices that can change two lives forever.",
-readBook:"READ THE E-BOOK",listenBook:"LISTEN TO THE AUDIOBOOK",
-silenceText:"More information and editions will be added soon.",
-screenLabel:"03 / FILM & TELEVISION",screenTitle:"Stories for the Screen",
-screenText:"Film adaptation rights for On the Other Side of the Bridge are available for discussion. The project is envisioned as a feature-length crime thriller with psychological drama and a morally complex story.",
-screenButton:"ENQUIRIES ABOUT ADAPTATION RIGHTS",
-contactLabel:"04 / GET IN TOUCH",contactTitle:"Contact",
-contactText:"For publishing, translation, film adaptation and professional enquiries:",
-footer:"© 2026 Andrea Dre. All rights reserved."
-},
-ua:{
-navAuthor:"АВТОР",navBooks:"КНИГИ",navScreen:"ЕКРАНІЗАЦІЯ",navContact:"КОНТАКТИ",
-eyebrow:"ОФІЦІЙНИЙ САЙТ АВТОРА",
-headline:"Історії,<br>що залишаються з тобою.",
-heroText:"Злочини. Таємниці. Людська природа. Історії, де кожен вибір має наслідки.",
-heroButton:"ПЕРЕГЛЯНУТИ КНИГИ",
-aboutLabel:"01 / ПРО АВТОРА",aboutTitle:"Andrea Dre",
-aboutText:"Andrea Dre — автор художньої літератури. У його творах досліджуються людська природа, складні рішення, помста та наслідки минулого. Його історії поєднують напружений сюжет, психологічну глибину та кінематографічну оповідь.",
-booksLabel:"02 / КНИГИ",booksTitle:"Вибрані твори",
-booksIntro:"Відкрийте для себе історії, доступні видання та аудіоверсії.",
-bridgeText:"Кримінальний трилер, події якого розгортаються в Мілані. Історія помсти, втрати, корупції та рішень, здатних назавжди змінити два життя.",
-readBook:"ЧИТАТИ ЕЛЕКТРОННУ КНИГУ",listenBook:"СЛУХАТИ АУДІОКНИГУ",
-silenceText:"Інформацію про книгу та доступні видання буде додано незабаром.",
-screenLabel:"03 / КІНО ТА ТЕЛЕБАЧЕННЯ",screenTitle:"Історії для екрана",
-screenText:"Права на екранізацію книги «По той бік мосту» відкриті для обговорення. Проєкт задуманий як повнометражний кримінальний трилер із психологічною драмою та складним моральним конфліктом.",
-screenButton:"ЗАПИТ ЩОДО ПРАВ НА ЕКРАНІЗАЦІЮ",
-contactLabel:"04 / ЗВ'ЯЗОК",contactTitle:"Контакти",
-contactText:"Для видавничих пропозицій, перекладу, екранізації та професійної співпраці:",
-footer:"© 2026 Andrea Dre. Усі права захищено."
-},
-it:{
-navAuthor:"AUTORE",navBooks:"LIBRI",navScreen:"CINEMA",navContact:"CONTATTI",
-eyebrow:"SITO UFFICIALE DELL'AUTORE",
-headline:"Storie che<br>restano con te.",
-heroText:"Crimine. Segreti. Natura umana. Storie in cui ogni scelta ha delle conseguenze.",
-heroButton:"SCOPRI I LIBRI",
-aboutLabel:"01 / L'AUTORE",aboutTitle:"Andrea Dre",
-aboutText:"Andrea Dre è uno scrittore di narrativa. Le sue storie esplorano la natura umana, le scelte difficili, la vendetta e le conseguenze del passato. Le sue opere uniscono suspense, profondità psicologica e narrazione cinematografica.",
-booksLabel:"02 / I LIBRI",booksTitle:"Opere selezionate",
-booksIntro:"Scopri le storie, le edizioni disponibili e le versioni audio.",
-bridgeText:"Un thriller criminale ambientato a Milano. Una storia di vendetta, perdita, corruzione e scelte capaci di cambiare per sempre due vite.",
-readBook:"LEGGI L'E-BOOK",listenBook:"ASCOLTA L'AUDIOLIBRO",
-silenceText:"Ulteriori informazioni e le edizioni disponibili saranno aggiunte prossimamente.",
-screenLabel:"03 / CINEMA E TELEVISIONE",screenTitle:"Storie per lo schermo",
-screenText:"I diritti per l'adattamento cinematografico di On the Other Side of the Bridge sono disponibili per valutazione. Il progetto è concepito come un lungometraggio thriller criminale con elementi di dramma psicologico e un complesso conflitto morale.",
-screenButton:"RICHIESTE SUI DIRITTI DI ADATTAMENTO",
-contactLabel:"04 / CONTATTI",contactTitle:"Contatti",
-contactText:"Per proposte editoriali, traduzioni, adattamenti cinematografici e collaborazioni professionali:",
-footer:"© 2026 Andrea Dre. Tutti i diritti riservati."
-}
-};
 
 const editions = {
+
   en: {
     bridge: {
       title: "On the Other Side of the Bridge",
@@ -239,6 +455,7 @@ const editions = {
       ebook: "https://play.google.com/store/books/details?id=sZ83EgAAQBAJ",
       audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_ON_THE_OTHER_SIDE_OF_THE_BRIDGE?id=AQAAAEAme1Y7YM"
     },
+
     silence: {
       title: "Thirty Days of Silence",
       cover: "https://books.google.com/books/publisher/content/images/frontcover/Uxg9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
@@ -246,6 +463,7 @@ const editions = {
       audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_THIRTY_DAYS_OF_SILENCE?id=AQAAAECmZEUk8M"
     }
   },
+
   ua: {
     bridge: {
       title: "По той бік мосту",
@@ -253,6 +471,7 @@ const editions = {
       ebook: "https://play.google.com/store/books/details?id=7Z83EgAAQBAJ",
       audio: ""
     },
+
     silence: {
       title: "Тридцять днів тиші",
       cover: "https://books.google.com/books/publisher/content/images/frontcover/Xhc9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
@@ -260,6 +479,7 @@ const editions = {
       audio: ""
     }
   },
+
   it: {
     bridge: {
       title: "Dall'altra parte del ponte",
@@ -267,6 +487,7 @@ const editions = {
       ebook: "https://play.google.com/store/books/details/Andrea_Dre_DALL_ALTRA_PARTE_DEL_PONTE?id=-r46EgAAQBAJ",
       audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_DALL_ALTRA_PARTE_DEL_PONTE?id=AQAAAEAmu137aM"
     },
+
     silence: {
       title: "Trenta giorni di silenzio",
       cover: "https://books.google.com/books/publisher/content/images/frontcover/9Rc9EgAAQBAJ?fife=w800-h1200&source=gbs_api",
@@ -274,42 +495,208 @@ const editions = {
       audio: "https://play.google.com/store/audiobooks/details/Andrea_Dre_TRENTA_GIORNI_DI_SILENZIO?id=AQAAAECmpB7kqM"
     }
   }
+
 };
 
+
+const translations = {
+
+  en: {
+    navAuthor: "AUTHOR",
+    navBooks: "BOOKS",
+    navScreen: "SCREEN",
+    navContact: "CONTACT",
+
+    eyebrow: "OFFICIAL AUTHOR WEBSITE",
+    headline: "Stories that<br>stay with you.",
+    heroText: "Crime. Secrets. Human nature. Stories where every choice has a consequence.",
+    heroButton: "EXPLORE THE BOOKS",
+
+    aboutLabel: "01 / THE AUTHOR",
+    aboutTitle: "Andrea Dre",
+    aboutText: "Andrea Dre is a fiction author whose stories explore human nature, difficult choices, revenge and the consequences of the past. His work brings together suspense, psychological depth and cinematic storytelling.",
+
+    booksLabel: "02 / THE BOOKS",
+    booksTitle: "Selected Works",
+    booksIntro: "Discover the stories, available editions and audio experiences.",
+
+    bridgeText: "A crime thriller set in Milan. A story of revenge, loss, corruption and the choices that can change two lives forever.",
+    silenceText: "A story that explores silence, human nature and the events that can change everything.",
+
+    readBook: "READ THE E-BOOK",
+    listenBook: "LISTEN TO THE AUDIOBOOK",
+
+    screenLabel: "03 / FILM & TELEVISION",
+    screenTitle: "Stories for the Screen",
+    screenText: "Film adaptation rights for On the Other Side of the Bridge are available for discussion. The project is envisioned as a feature-length crime thriller with psychological drama and a morally complex story.",
+    screenButton: "ENQUIRIES ABOUT ADAPTATION RIGHTS",
+
+    contactLabel: "04 / GET IN TOUCH",
+    contactTitle: "Contact",
+    contactText: "For publishing, translation, film adaptation and professional enquiries:",
+
+    footer: "© 2026 Andrea Dre. All rights reserved."
+  },
+
+
+  ua: {
+    navAuthor: "АВТОР",
+    navBooks: "КНИГИ",
+    navScreen: "ЕКРАНІЗАЦІЯ",
+    navContact: "КОНТАКТИ",
+
+    eyebrow: "ОФІЦІЙНИЙ САЙТ АВТОРА",
+    headline: "Історії,<br>що залишаються з тобою.",
+    heroText: "Злочини. Таємниці. Людська природа. Історії, де кожен вибір має наслідки.",
+    heroButton: "ПЕРЕГЛЯНУТИ КНИГИ",
+
+    aboutLabel: "01 / ПРО АВТОРА",
+    aboutTitle: "Andrea Dre",
+    aboutText: "Andrea Dre — автор художньої літератури. У його творах досліджуються людська природа, складні рішення, помста та наслідки минулого. Його історії поєднують напружений сюжет, психологічну глибину та кінематографічну оповідь.",
+
+    booksLabel: "02 / КНИГИ",
+    booksTitle: "Вибрані твори",
+    booksIntro: "Відкрийте для себе історії, доступні видання та аудіоверсії.",
+
+    bridgeText: "Кримінальний трилер, події якого розгортаються в Мілані. Історія помсти, втрати, корупції та рішень, здатних назавжди змінити два життя.",
+    silenceText: "Історія про мовчання, людську природу та події, які можуть змінити все.",
+
+    readBook: "ЧИТАТИ ЕЛЕКТРОННУ КНИГУ",
+    listenBook: "СЛУХАТИ АУДІОКНИГУ",
+
+    screenLabel: "03 / КІНО ТА ТЕЛЕБАЧЕННЯ",
+    screenTitle: "Історії для екрана",
+    screenText: "Права на екранізацію книги «По той бік мосту» відкриті для обговорення. Проєкт задуманий як повнометражний кримінальний трилер із психологічною драмою та складним моральним конфліктом.",
+    screenButton: "ЗАПИТ ЩОДО ПРАВ НА ЕКРАНІЗАЦІЮ",
+
+    contactLabel: "04 / ЗВ'ЯЗОК",
+    contactTitle: "Контакти",
+    contactText: "Для видавничих пропозицій, перекладу, екранізації та професійної співпраці:",
+
+    footer: "© 2026 Andrea Dre. Усі права захищено."
+  },
+
+
+  it: {
+    navAuthor: "AUTORE",
+    navBooks: "LIBRI",
+    navScreen: "CINEMA",
+    navContact: "CONTATTI",
+
+    eyebrow: "SITO UFFICIALE DELL'AUTORE",
+    headline: "Storie che<br>restano con te.",
+    heroText: "Crimine. Segreti. Natura umana. Storie in cui ogni scelta ha delle conseguenze.",
+    heroButton: "SCOPRI I LIBRI",
+
+    aboutLabel: "01 / L'AUTORE",
+    aboutTitle: "Andrea Dre",
+    aboutText: "Andrea Dre è uno scrittore di narrativa. Le sue storie esplorano la natura umana, le scelte difficili, la vendetta e le conseguenze del passato. Le sue opere uniscono suspense, profondità psicologica e narrazione cinematografica.",
+
+    booksLabel: "02 / I LIBRI",
+    booksTitle: "Opere selezionate",
+    booksIntro: "Scopri le storie, le edizioni disponibili e le versioni audio.",
+
+    bridgeText: "Un thriller criminale ambientato a Milano. Una storia di vendetta, perdita, corruzione e scelte capaci di cambiare per sempre due vite.",
+    silenceText: "Una storia che esplora il silenzio, la natura umana e gli eventi che possono cambiare tutto.",
+
+    readBook: "LEGGI L'E-BOOK",
+    listenBook: "ASCOLTA L'AUDIOLIBRO",
+
+    screenLabel: "03 / CINEMA E TELEVISIONE",
+    screenTitle: "Storie per lo schermo",
+    screenText: "I diritti per l'adattamento cinematografico di Dall'altra parte del ponte sono disponibili per valutazione. Il progetto è concepito come un lungometraggio thriller criminale con elementi di dramma psicologico e un complesso conflitto morale.",
+    screenButton: "RICHIESTE SUI DIRITTI DI ADATTAMENTO",
+
+    contactLabel: "04 / CONTATTI",
+    contactTitle: "Contatti",
+    contactText: "Per proposte editoriali, traduzioni, adattamenti cinematografici e collaborazioni professionali:",
+
+    footer: "© 2026 Andrea Dre. Tutti i diritti riservati."
+  }
+
+};
+
+
 function updateBookEditions(lang) {
+
   ["bridge", "silence"].forEach(id => {
+
     const book = editions[lang][id];
 
-    document.getElementById(id + "Title").textContent = book.title;
-    document.getElementById(id + "Cover").src = book.cover;
-    document.getElementById(id + "Cover").alt = book.title;
-    document.getElementById(id + "Ebook").href = book.ebook;
-
+    const title = document.getElementById(id + "Title");
+    const cover = document.getElementById(id + "Cover");
+    const ebook = document.getElementById(id + "Ebook");
     const audio = document.getElementById(id + "Audio");
+
+    title.textContent = book.title;
+
+    cover.src = book.cover;
+    cover.alt = book.title;
+
+    ebook.href = book.ebook;
+
     audio.hidden = !book.audio;
-    if (book.audio) audio.href = book.audio;
+
+    if (book.audio) {
+      audio.href = book.audio;
+    }
+
   });
+
 }
 
-function setLanguage(lang){
-const t=translations[lang];
+
+function setLanguage(lang) {
+
+  const t = translations[lang];
+
+  if (!t) return;
+
+  document.documentElement.lang = lang === "ua" ? "uk" : lang;
+
+  document.querySelectorAll("[data-i]").forEach(el => {
+
+    const key = el.dataset.i;
+
+    if (t[key]) {
+      el.innerHTML = t[key];
+    }
+
+  });
+
   updateBookEditions(lang);
-document.documentElement.lang=lang==="ua"?"uk":lang;
-document.querySelectorAll("[data-i]").forEach(el=>{
-const key=el.dataset.i;
-if(t[key]) el.innerHTML=t[key];
-});
-document.querySelectorAll(".languages button").forEach(btn=>{
-btn.classList.toggle("active",btn.dataset.lang===lang);
-});
-try{localStorage.setItem("andreaLanguage",lang);}catch(e){}
+
+  document.querySelectorAll(".languages button").forEach(btn => {
+
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+
+  });
+
+  try {
+    localStorage.setItem("andreaLanguage", lang);
+  } catch(e) {}
+
 }
-document.querySelectorAll(".languages button").forEach(btn=>{
-btn.addEventListener("click",()=>setLanguage(btn.dataset.lang));
+
+
+document.querySelectorAll(".languages button").forEach(btn => {
+
+  btn.addEventListener("click", () => {
+    setLanguage(btn.dataset.lang);
+  });
+
 });
-let saved="en";
-try{saved=localStorage.getItem("andreaLanguage")||"en";}catch(e){}
-setLanguage(translations[saved]?saved:"en");
+
+
+let saved = "en";
+
+try {
+  saved = localStorage.getItem("andreaLanguage") || "en";
+} catch(e) {}
+
+setLanguage(translations[saved] ? saved : "en");
+
 </script>
+
 </body>
 </html>
